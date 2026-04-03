@@ -30,11 +30,19 @@ export default function HomeScreen({ onPlay }: Props) {
 
       <div className="absolute w-125 h-125 bg-green-500 opacity-20 blur-[200px] rounded-full"></div>
 
-      <h1 className="text-6xl font-extrabold tracking-widest text-yellow-400 mb-10 z-10">
-        TYPEJACK
+      <h1
+        className="text-6xl md:text-8xl tracking-tight leading-none z-10 flex items-end"
+        style={{ filter: "drop-shadow(0 0 35px rgba(234,179,8,0.4))" }}
+      >
+        <span className="font-black text-yellow-400 text-6xl md:text-7xl">
+          TYPE
+        </span>
+        <span className="italic font-light text-yellow-300 mr-2 text-5xl md:text-6xl">
+          jack
+        </span>
       </h1>
-
-      <p className="text-gray-300 mb-8 text-lg z-10">
+ 
+      <p className="text-gray-300 mb-7 mt-4 text-lg z-10">
         Play Blackjack. Win Big.
       </p>
 
